@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aditya Makhija</h1>
-<h3 align="center">A passionate full Stack developer</h3>
+<h3 align="center">Data Engineer | ML Engineer | Software Developer</h3>
 
 - 📫 How to reach me **aditya3makhija@gmail.com**
 
